@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video-player</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5f5f5;
+        }
+
+        .navbar {
+            background-color: #fff;
+            padding: 12px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 90px;
+            height: 32px;
+            background-color: #000;
+            border-radius: 6px;
+        }
+
+        .search-bar {
+            width: 500px;
+            height: 40px;
+            background-color: #f0f0f0;
+            border-radius: 20px;
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .nav-icon {
+            width: 40px;
+            height: 40px;
+            background-color: #e0e0e0;
+            border-radius: 50%;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px 24px;
+            max-width: 1800px;
+            margin: 0 auto;
+        }
+
+        .main-content {
+            flex: 1;
+        }
+
+        .video-player {
+            width: 100%;
+            aspect-ratio: 16/9;
+            background-color: #1a1a1a;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .video-controls {
+            width: 150px;
+            height: 40px;
+            background-color: #e0e0e0;
+            border-radius: 8px;
+        }
+
+        .sidebar {
+            width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .video-item {
+            display: flex;
+            gap: 12px;
+            background-color: #fff;
+            padding: 8px;
+            border-radius: 10px;
+        }
+
+        .video-thumbnail {
+            width: 160px;
+            height: 90px;
+            background-color: #d0d0d0;
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+
+        .video-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .video-title {
+            width: 100%;
+            height: 16px;
+            background-color: #e0e0e0;
+            border-radius: 4px;
+        }
+
+        .video-meta {
+            width: 70%;
+            height: 12px;
+            background-color: #e8e8e8;
+            border-radius: 4px;
+        }
+
+        .video-meta.short {
+            width: 50%;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo"></div>
+            <div class="search-bar"></div>
+        </div>
+        <div class="nav-right">
+            <div class="nav-icon"></div>
+            <div class="nav-icon"></div>
+            <div class="nav-icon"></div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="main-content">
+            <div class="video-player"></div>
+            <div class="video-controls"></div>
+        </div>
+
+        <div class="sidebar">
+            <div class="video-item">
+                <div class="video-thumbnail"></div>
+                <div class="video-info">
+                    <div class="video-title"></div>
+                    <div class="video-meta"></div>
+                    <div class="video-meta short"></div>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-thumbnail"></div>
+                <div class="video-info">
+                    <div class="video-title"></div>
+                    <div class="video-meta"></div>
+                    <div class="video-meta short"></div>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-thumbnail"></div>
+                <div class="video-info">
+                    <div class="video-title"></div>
+                    <div class="video-meta"></div>
+                    <div class="video-meta short"></div>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-thumbnail"></div>
+                <div class="video-info">
+                    <div class="video-title"></div>
+                    <div class="video-meta"></div>
+                    <div class="video-meta short"></div>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-thumbnail"></div>
+                <div class="video-info">
+                    <div class="video-title"></div>
+                    <div class="video-meta"></div>
+                    <div class="video-meta short"></div>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-thumbnail"></div>
+                <div class="video-info">
+                    <div class="video-title"></div>
+                    <div class="video-meta"></div>
+                    <div class="video-meta short"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

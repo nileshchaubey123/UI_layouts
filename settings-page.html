@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings-page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            display: flex;
+        }
+
+        .sidebar {
+            width: 230px;
+            background-color: #fff;
+            border-right: 1px solid #e0e0e0;
+            padding: 20px;
+            height: 100vh;
+        }
+
+        .sidebar-header {
+            width: 180px;
+            height: 24px;
+            background-color: #e0e0e0;
+            border-radius: 6px;
+            margin-bottom: 30px;
+        }
+
+        .sidebar-section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            width: 90px;
+            height: 18px;
+            background-color: #d0d0d0;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        .menu-item {
+            width: 180px;
+            height: 36px;
+            background-color: #f5f5f5;
+            border-radius: 6px;
+            margin-bottom: 8px;
+            cursor: pointer;
+        }
+
+        .menu-item:hover {
+            background-color: #e8e8e8;
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 40px 60px;
+            max-width: 900px;
+        }
+
+        .page-title {
+            width: 120px;
+            height: 28px;
+            background-color: #d0d0d0;
+            border-radius: 6px;
+            margin-bottom: 40px;
+        }
+
+        .form-section {
+            margin-bottom: 35px;
+        }
+
+        .form-label {
+            width: 140px;
+            height: 18px;
+            background-color: #d0d0d0;
+            border-radius: 4px;
+            margin-bottom: 10px;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+
+        .input-field {
+            width: 100px;
+            height: 22px;
+            background-color: #e8e8e8;
+            border-radius: 4px;
+        }
+
+        .input-text {
+            width: 280px;
+            height: 22px;
+            background-color: #e8e8e8;
+            border-radius: 4px;
+        }
+
+        .input-long {
+            width: 550px;
+            height: 38px;
+            background-color: #e8e8e8;
+            border-radius: 6px;
+        }
+
+        .toggle-section {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .toggle-label {
+            width: 60px;
+            height: 20px;
+            background-color: #d0d0d0;
+            border-radius: 4px;
+        }
+
+        .toggle-switch {
+            width: 50px;
+            height: 28px;
+            background-color: #000;
+            border-radius: 14px;
+            cursor: pointer;
+        }
+
+        .toggle-switch.off {
+            background-color: #d0d0d0;
+        }
+
+        .form-actions {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 50px;
+        }
+
+        .btn {
+            height: 42px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-cancel {
+            width: 100px;
+            background-color: #e8e8e8;
+        }
+
+        .btn-cancel:hover {
+            background-color: #d0d0d0;
+        }
+
+        .btn-submit {
+            width: 120px;
+            background-color: #000;
+        }
+
+        .btn-submit:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header"></div>
+        
+        <div class="sidebar-section">
+            <div class="section-title"></div>
+            <div class="menu-item"></div>
+            <div class="menu-item"></div>
+            <div class="menu-item"></div>
+        </div>
+
+        <div class="sidebar-section">
+            <div class="section-title"></div>
+            <div class="menu-item"></div>
+            <div class="menu-item"></div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="page-title"></div>
+
+        <div class="form-section">
+            <div class="form-label"></div>
+            <div class="form-group">
+                <div class="input-field"></div>
+                <div class="input-text"></div>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <div class="form-label"></div>
+            <div class="form-group">
+                <div class="input-field"></div>
+                <div class="input-text"></div>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <div class="form-label"></div>
+            <div class="input-long"></div>
+        </div>
+
+        <div class="form-section">
+            <div class="form-label"></div>
+            <div class="input-long"></div>
+            <div class="toggle-section">
+                <div class="toggle-label"></div>
+                <div class="toggle-switch off"></div>
+            </div>
+            <div class="toggle-section">
+                <div class="toggle-label"></div>
+                <div class="toggle-switch"></div>
+            </div>
+        </div>
+
+        <div class="form-actions">
+            <button class="btn btn-cancel"></button>
+            <button class="btn btn-submit"></button>
+        </div>
+    </div>
+</body>
+</html>

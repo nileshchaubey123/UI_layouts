@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>filter+grid layout</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      background: #f5f5f5;
+    }
+
+    body {
+      height: 100vh;
+    }
+
+    .topbar {
+      height: 60px;
+      background: white;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      gap: 20px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .logo {
+      width: 120px;
+      height: 30px;
+      background: black;
+      border-radius: 6px;
+    }
+
+    .search {
+      flex: 1;
+      height: 30px;
+      background: #eee;
+      border-radius: 20px;
+    }
+
+    .profile {
+      width: 30px;
+      height: 30px;
+      background: #ddd;
+      border-radius: 50%;
+    }
+
+    .page {
+      display: flex;
+      height: calc(100vh - 60px);
+    }
+
+    .sidebar {
+      width: 260px;
+      padding: 20px;
+      background: white;
+      border-right: 1px solid #ddd;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .side-title {
+      width: 80px;
+      height: 16px;
+      background: #ddd;
+      border-radius: 6px;
+    }
+
+    .side-box {
+      height: 40px;
+      background: #eee;
+      border-radius: 8px;
+    }
+
+    .side-line {
+      height: 6px;
+      background: #eee;
+      border-radius: 4px;
+    }
+
+    .content {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .content-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .heading {
+      width: 200px;
+      height: 20px;
+      background: #ddd;
+      border-radius: 6px;
+    }
+
+    .filter {
+      width: 100px;
+      height: 20px;
+      background: #ddd;
+      border-radius: 6px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      height: 240px;
+      background: #eee;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="logo"></div>
+    <div class="search"></div>
+    <div class="profile"></div>
+  </div>
+
+  <div class="page">
+
+    <div class="sidebar">
+      <div class="side-title"></div>
+      <div class="side-box"></div>
+
+      <div class="side-title"></div>
+      <div class="side-line"></div>
+
+      <div class="side-title"></div>
+      <div class="side-box"></div>
+      <div class="side-box"></div>
+      <div class="side-box"></div>
+
+      <div class="side-title"></div>
+      <div class="side-box"></div>
+      <div class="side-box"></div>
+    </div>
+
+    <div class="content">
+
+      <div class="content-header">
+        <div class="heading"></div>
+        <div class="filter"></div>
+      </div>
+
+      <div class="card-grid">
+        <div class="card"></div>
+        <div class="card"></div>
+        <div class="card"></div>
+        <div class="card"></div>
+        <div class="card"></div>
+        <div class="card"></div>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>

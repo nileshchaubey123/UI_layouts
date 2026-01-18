@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>3-column-feed</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f5f5f5;
+}
+
+body {
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  height: 100%;
+}
+
+.left {
+  width: 220px;
+  padding: 15px;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-right: 1px solid #ddd;
+}
+
+.menu {
+  height: 40px;
+  background: #e6e6e6;
+  border-radius: 8px;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.logout {
+  height: 50px;
+  background: black;
+  border-radius: 8px;
+}
+.middle {
+  flex: 1;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.topbar {
+  height: 50px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.box {
+  background: #eaeaea;
+  border-radius: 10px;
+}
+
+.big {
+  height: 180px;
+}
+
+.right {
+  width: 300px;
+  padding: 15px;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-left: 1px solid #ddd;
+}
+
+.search {
+  height: 40px;
+  background: #e6e6e6;
+  border-radius: 20px;
+}
+
+.card {
+  height: 220px;
+  background: #eaeaea;
+  border-radius: 12px;
+}
+
+  </style>
+
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="left">
+      <div class="menu"></div>
+      <div class="menu"></div>
+      <div class="menu"></div>
+      <div class="menu"></div>
+      <div class="menu"></div>
+
+      <div class="spacer"></div>
+
+      <div class="logout"></div>
+    </div>
+
+
+    <div class="middle">
+      <div class="topbar"></div>
+
+      <div class="box big"></div>
+      <div class="box big"></div>
+      <div class="box big"></div>
+    </div>
+
+
+    <div class="right">
+      <div class="search"></div>
+      <div class="card"></div>
+      <div class="card"></div>
+    </div>
+
+  </div>
+
+</body>
+</html>
